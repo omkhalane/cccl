@@ -3,6 +3,7 @@
 
 #include <cuda/version>
 
+#include <algorithm>
 #include <execution>
 #include <numeric>
 #include <vector>
